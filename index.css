@@ -1,0 +1,629 @@
+/*----------ส่วนbodyทั่วๆไป----------*/
+body {
+    background-color: #1a1a1a;;
+    letter-spacing: .01em;
+    font-size: 15px;
+    line-height: 26px;
+}
+body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline
+}
+h1{
+    font-size: 28pt;
+    line-height: 30pt;
+}
+:root{
+    color-scheme: dark;
+}
+
+
+
+
+
+/*----------Wrapper---------*/
+#wrapper p,body {
+    font-family: "Open Sans",Helvetica,Arial,sans-serif
+}
+#wrapper {
+    background: #0c1633;
+    min-height: 100%;
+    color: #fff;
+    max-width: 2200px;
+    overflow: hidden;
+    margin: 0 auto -400px
+}
+#wrapper{
+    position: relative;
+}
+#wrapper, .anchor, .header_subtitle, .serviceList {
+    position: relative;
+}
+/*----------logo header----------*/
+.logo {
+    margin: 10px 10px 10px 40px;
+    float: left
+}
+.logo img {
+    width: 60px;
+    height: 60px
+}
+
+
+
+
+
+
+
+
+/*---ส่วน header---*/
+#header {
+    width: 100%;
+    color: #fff;
+    font-size: 14px;
+    position: absolute;
+    top: 0;
+    z-index: 3
+}
+.header_title {
+    font-size: 28px;
+    font-weight: 800;
+    float: left;
+    margin: 10px 2px;
+}
+.header_title_main {
+    height: 30px;
+}
+.header2 {
+    height: 30px;
+    font-size: 22px;
+}
+#header {
+    padding-bottom: 40px;
+    position: absolute
+}
+.main_block {
+    padding: 0 0 80px;
+    height: 1100px
+}
+.main_block h1 {
+    font-size: 94px;
+    font-weight: 800;
+    line-height: 90px;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 0
+}
+.main_block, .slant_container {
+    background: #162458;
+    position: relative;
+}
+/*.smalltext {
+    position: absolute;
+    font-size: 6px;
+    right: -8px;
+    top: -4px
+}*/
+
+
+#bg_slant1 {
+    left: -80%;
+    top: 530px;
+    height: 75%;
+    width: 250%;
+    background: #202d6f;
+    transform: rotate(15deg)
+}
+
+#bg_slant2 {
+    height: 200px;
+    background: #1c2b71;
+    transform: rotate(1deg);
+    top: -50px;
+}
+
+#bg_slant3 {
+    height: 500px;
+    background: #0c1633;
+    transform: rotate(-8deg);
+    top: 800px
+}
+
+.main_slant {
+    position: absolute;
+    width: 200%;
+    left: -50%
+}
+
+a,
+a:visited {
+    color: #72a2ff;
+    text-decoration: none;
+}
+
+
+/*-------ส่วนบนสุด---------*/
+
+.logo_obs_topleft img {
+    width: 60px;
+    height: 60px;
+    margin: 10px 10px 10px 40px;
+    float: left;
+}
+
+
+
+/*---(icon)----*/
+#SocialButtons {
+    position: absolute;
+    bottom: 10px;
+    right: 40px;
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+}
+
+#SocialButtons img {
+    min-width: 30px;
+    height: 30px;
+    color: #fff;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 1px 4px 3px;
+    display: block;
+    text-align: center;
+    bottom: 20px;
+    right: 0
+}
+
+#SocialButtons>div {
+    position: relative;
+    margin-right: 4px;
+}
+
+#discordbutton {
+    background: #5865f2;
+    padding: 4px 0 0;
+}
+
+.icon-discord {
+    width: 20px;
+    height: 20px;
+    padding: 0 2px;
+    left: 0;
+    top: 3px
+}
+
+.icon-discord {
+    width: 24px;
+    height: 24px;
+    position: relative;
+    top: 2px;
+    margin: -2px
+}
+
+#twitterButton {
+    background: #00acee;
+}
+
+
+
+#mastodonbutton {
+    background: #6364ff;
+    padding: 5px 0 0
+}
+
+.icon-mastodon {
+    width: 20px;
+    height: 20px;
+    position: relative;
+}
+
+#githubbutton {
+    background: #000;
+    padding: 5px;
+}
+
+
+/*---Home Dowload News Help Forum ---*/
+.menu {
+    font-size: 20px;
+    font-weight: 200;
+    margin-top: 10px;
+    margin-right: 40px;
+    float: right;
+}
+
+.menu .active {
+    border-bottom: 3px solid #256eff
+}
+
+.menu a {
+    color: #fff;
+    display: block
+}
+
+.menu a:hover {
+    color: #0772c1
+}
+
+.menu .active {
+    border-bottom: 3px solid #256eff
+}
+
+.menu>li {
+    float: none;
+    display: inline-block;
+    margin: 0 8px
+}
+
+.menu>li>a {
+    padding: 2px 10px
+}
+
+/*-----ส่วน download ถึงรูปภาพ -----*/
+.pagewidth {
+    position: relative;
+    width: 960px;
+    margin: 0 auto
+}
+
+.main_blurb {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    padding-top: 60px;
+}
+
+#latestVersions {
+    height: 20px;
+    width: 100%;
+    display: block;
+    margin: 16px 0 20px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+}
+
+.latest_icon {
+    display: inline-block;
+    position: relative
+}
+
+.latest_icon {
+    width: 20px;
+    height: 20px;
+    background: url("/icon/OS_icons-small_white.png") 0 0/cover;
+    margin: 0 4px 0 12px
+}
+
+.latest_icon+.latest_icon {
+    margin-left: -4px
+}
+
+.latest_win {
+    top: 4px
+}
+
+.latest_mac {
+    background-position: -20px 0;
+    top: 3px
+}
+
+.latest_lin {
+    background-position: -40px 0;
+    top: 4px
+}
+
+.green_btn {
+    font-weight: 700;
+    text-decoration: none;
+    background: #256eff;
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+    font-size: 24px;
+    min-width: 220px;
+    top: 0;
+    left: 0;
+    cursor: pointer;
+    border: none;
+    position: relative;
+}
+
+.home_download {
+    text-align: center;
+    margin: 48px 0 32px;
+    position: relative;
+}
+
+.home_text {
+    font-size: 20px;
+    text-align: center;
+}
+
+.demo_obs-window {
+    width: 800px;
+    height: 668px;
+    display: block;
+    background-color: #3a3a3a;
+    position: relative;
+    margin: 48px auto 0;
+    max-width: 90%
+}
+
+/*------ส่วน sponser -----*/
+.support_block {
+    background: #0c1633;
+    color: #fff;
+    overflow: hidden;
+    padding: 120px 0 60px
+}
+
+.support_block {
+    position: relative;
+}
+
+.support_blurb {
+    margin: 0 auto;
+    padding: 60px 0 0;
+    box-sizing: border-box;
+    text-align: center
+}
+
+.support_item {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 8px 32px;
+    max-width: 77px;
+    height: 44px
+}
+
+.support_item img {
+    height: 100%;
+    width: 100%;
+    vertical-align: middle;
+    object-fit: contain
+}
+
+.support_list_container {
+    text-align: center;
+    min-height: 80px;
+    margin-bottom: 40px
+}
+
+.support_list_title,
+h3 {
+    font-size: 24pt;
+    line-height: 26pt;
+    font-weight: 700
+}
+
+/*--คำสั่งนี้ไม่ทำงาน--*/
+.support_list {
+    margin-bottom: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#premiere_supports .support_item {
+    max-width: 288px;
+    height: 165px
+}
+
+#diamond_supports .support_item {
+    max-width: 262px;
+    height: 150px
+}
+
+#gold_supports .support_item {
+    max-width: 175px;
+    height: 100px
+}
+/*-----ALL BLOCK----*/
+.fourth_blurb h1, .second_blurb h1, .support_blurb h1, .third_blurb h1 {
+    padding-bottom: 24px;
+    border-bottom: 3px solid #256eff;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    width: 90%;
+    margin: 0 auto 8px;
+    text-align: center;
+}
+
+/*----second_block ---*/
+.second_block {
+    background: #162458;
+    color: #fff;
+    overflow: hidden;
+    padding: 20px 0 0
+}
+
+.second_blurb {
+    margin: 0 auto;
+    padding: 60px 0 120px;
+    box-sizing: border-box
+}
+.second_blurb {
+    padding-top: 40px;
+}
+
+.second_blurb h1{
+    padding-bottom: 24px;
+    border-bottom: 3px solid #256eff;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    width: 90%;
+    margin: 0 auto 8px;
+    text-align: center;
+    font-size: 28pt;
+    line-height: 30pt;
+}
+.second_blurb .blurb_text {
+    width: 90%;
+    text-align: center;
+    margin: 0 auto;
+}
+.kirbycolumns {
+    margin-top: 30px;
+    margin-right: -20px
+}
+.kirbycolumn {
+    display: inline-block;
+    vertical-align: top;
+    padding-right: 1%;
+    box-sizing: border-box
+}
+.kirbycolumns-2 .kirbycolumn {
+    width: 49%;
+}
+
+.featureItem {
+    width: 360px;
+    height: 280px;
+    margin: 0 8px 5px 0
+}
+.featureItem+p {
+    font-size: 14px;
+    max-width: 360px;
+    color: #fff;
+    margin: -3px auto 0
+}
+.featureItem img {
+    transform: scale(.9);
+    transition: transform .3s ease-in-out;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/*------third_block------*/
+.third_blurb .blurb_text {
+    width: 90%;
+    margin: 0 auto;
+    text-align: center
+}
+.fourth_block,.third_block {
+    padding: 120px 0;
+    color: #eee;
+    overflow: hidden
+}
+.third_block .featureItem+p {
+    color: #ddd
+}
+
+
+/*------ fourth_block------*/
+.fourth_blurb .blurb_text {
+    width: 90%;
+    margin: 0 auto
+}
+.fourth_block .blurb_text p {
+    max-width: 800px;
+    margin: 0 auto
+}
+
+.fourth_block {
+    background: 0 0/cover #162458
+}
+
+
+/*-------footer-------*/
+.footer,.footer_push {
+    height: 400px;
+    box-sizing: border-box
+}
+.footer {
+    position: relative;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 13px;
+    line-height: 19px;
+    background: rgba(0,0,0,.9);
+    text-shadow: 1px 1px 1px #1c1c1c;
+    padding: 60px 20px;
+    box-shadow: inset 0 4px 8px rgba(0,0,0,.3);
+    max-width: 2200px;
+    margin: 0 auto
+}
+.footer_extra {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    max-width: 1200px
+}
+.footer_left {
+    flex-grow: 4;
+    min-width: 300px;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap
+}
+.footer_left,.footer_right,.footer_row {
+    margin-bottom: 16px;
+    display: flex
+}
+.footer .logo {
+    margin: 0 16px 0 0
+}    
+.footer_row {
+    width: 100%;
+    font-size: 18px
+}
+.footer_social a {
+    width: 30px;
+    height: 30px;
+    margin-right: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.footer_right {
+    flex-direction: row;
+    flex-grow: 6
+}
+.footer_category {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 8px
+}
+.footer_items,.modal {
+    flex-direction: column
+}
+.footer_items {
+    display: flex;
+    align-items: flex-start;
+    text-align: left;
+    flex-grow: 1
+}
+.footer_items a {
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    margin: 8px 0
+}
+.copyright a:hover,.footer,.footer a,.languages a:hover {
+    color: #eee
+}
+.copyright,.languages {
+    width: 100%;
+    margin: 0 auto;
+    color: #888
+}
+.copyright,.languages{
+    text-align: center;
+}
+.copyright a,.languages a {
+    color: #bbb
+}
+.languages a{
+    text-decoration:underline;
+    margin: 4px 8px;
+}
+
